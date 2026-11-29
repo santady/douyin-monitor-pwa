@@ -1,26 +1,26 @@
-const CACHE = "pulse-atlas-shell-c952abde40124f348040";
+const CACHE = "pulse-atlas-shell-b13293b18a46dda3a41e";
 const INDEX_URL = new URL('./index.html', self.registration.scope).href;
 const SCOPE_PATH = new URL(self.registration.scope).pathname;
 const PRECACHE = [
   "./apple-touch-icon.png",
-  "./assets/AssetsPage-CM9D2zEs.js",
   "./assets/AssetsPage-DbF3K7gi.css",
-  "./assets/CrossPage-Cqj3QERZ.js",
+  "./assets/AssetsPage-_fLqXvuF.js",
+  "./assets/CrossPage-BTdK26Md.js",
   "./assets/CrossPage-iJAYzf5Q.css",
-  "./assets/EmptyState.vue_vue_type_script_setup_true_lang-DFG57TM_.js",
+  "./assets/EmptyState.vue_vue_type_script_setup_true_lang-TuVcQert.js",
   "./assets/NotoSansSC-VF-CHQeNmSG.woff2",
   "./assets/OperationsPage-C7yiVV_C.css",
-  "./assets/OperationsPage-CLKBGFnt.js",
-  "./assets/OverviewPage-Swv8poDt.js",
+  "./assets/OperationsPage-CodxTg7D.js",
   "./assets/OverviewPage-ZMNK7RqM.css",
-  "./assets/PlatformTabs.vue_vue_type_script_setup_true_lang-DY469sFn.js",
+  "./assets/OverviewPage-zbtblXi5.js",
+  "./assets/PlatformTabs.vue_vue_type_script_setup_true_lang-5J_8vpES.js",
   "./assets/SettingsPage-CQtAs2Y0.css",
-  "./assets/SettingsPage-DS3dbU2T.js",
-  "./assets/StudioPage-CAfgeb9C.js",
+  "./assets/SettingsPage-DnpBZOHc.js",
+  "./assets/StudioPage-q2Zdc0_4.js",
   "./assets/StudioPage-xXQcz65b.css",
-  "./assets/WorkbenchPage-GnGYtiZS.js",
+  "./assets/WorkbenchPage-DTNOHnTW.js",
   "./assets/WorkbenchPage-J3C3ph7H.css",
-  "./assets/index-CvI4qUcJ.js",
+  "./assets/index-DB5m_Gj4.js",
   "./assets/index-r19sv-qG.css",
   "./assets/ranking-CfWDK9Fs.js",
   "./icon-192.png",
@@ -32,24 +32,24 @@ const PRECACHE = [
   "./manifest.webmanifest"
 ];
 const ASSET_PATHS = new Set([
-  "./assets/AssetsPage-CM9D2zEs.js",
   "./assets/AssetsPage-DbF3K7gi.css",
-  "./assets/CrossPage-Cqj3QERZ.js",
+  "./assets/AssetsPage-_fLqXvuF.js",
+  "./assets/CrossPage-BTdK26Md.js",
   "./assets/CrossPage-iJAYzf5Q.css",
-  "./assets/EmptyState.vue_vue_type_script_setup_true_lang-DFG57TM_.js",
+  "./assets/EmptyState.vue_vue_type_script_setup_true_lang-TuVcQert.js",
   "./assets/NotoSansSC-VF-CHQeNmSG.woff2",
   "./assets/OperationsPage-C7yiVV_C.css",
-  "./assets/OperationsPage-CLKBGFnt.js",
-  "./assets/OverviewPage-Swv8poDt.js",
+  "./assets/OperationsPage-CodxTg7D.js",
   "./assets/OverviewPage-ZMNK7RqM.css",
-  "./assets/PlatformTabs.vue_vue_type_script_setup_true_lang-DY469sFn.js",
+  "./assets/OverviewPage-zbtblXi5.js",
+  "./assets/PlatformTabs.vue_vue_type_script_setup_true_lang-5J_8vpES.js",
   "./assets/SettingsPage-CQtAs2Y0.css",
-  "./assets/SettingsPage-DS3dbU2T.js",
-  "./assets/StudioPage-CAfgeb9C.js",
+  "./assets/SettingsPage-DnpBZOHc.js",
+  "./assets/StudioPage-q2Zdc0_4.js",
   "./assets/StudioPage-xXQcz65b.css",
-  "./assets/WorkbenchPage-GnGYtiZS.js",
+  "./assets/WorkbenchPage-DTNOHnTW.js",
   "./assets/WorkbenchPage-J3C3ph7H.css",
-  "./assets/index-CvI4qUcJ.js",
+  "./assets/index-DB5m_Gj4.js",
   "./assets/index-r19sv-qG.css",
   "./assets/ranking-CfWDK9Fs.js"
 ].map(path => new URL(path, self.registration.scope).pathname));
@@ -69,7 +69,7 @@ self.addEventListener('activate', event => {
     await Promise.all(keys
       .filter(key => key.startsWith('pulse-atlas-shell-') && key !== CACHE)
       .map(key => caches.delete(key)));
-    // pulse-atlas-data-v2 belongs to the application's public mirror data,
+    // pulse-atlas-data-* belongs to the application's public mirror data,
     // not to this shell, and must survive every shell upgrade.
     await self.clients.claim();
   })());
