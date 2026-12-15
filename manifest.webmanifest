@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "趋势观测站",
-  "short_name": "观测站",
-  "description": "抖音与小红书话题增长、趋势与数据工作台",
+  "name": "主题观测台",
+  "short_name": "观测台",
+  "description": "dsp平台与note平台主题增长、趋势与数据工作台",
   "lang": "zh-CN",
   "start_url": "./",
   "scope": "./",
